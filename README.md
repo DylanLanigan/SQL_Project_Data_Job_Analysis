@@ -1,1 +1,6 @@
-﻿# SQL_Project_Data_Job_Analysis
+﻿# Introduction
+# Background
+# Tools I Used
+# The Analysis
+# What I Learned
+# Conclusion
